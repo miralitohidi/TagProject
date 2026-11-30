@@ -116,7 +116,7 @@ body {
             {% for person in (record['performed_by'] or '').split('،') %}
                 {% if person.strip() %}
                     <span class="person">{{ person.strip() }}</span>
-                {% end if %}
+                {% endif %}
             {% endfor %}
         </div>
     </div>
